@@ -1,4 +1,4 @@
-# 🎮 Pixel Hub — Sistema de Gerenciamento de Jogadores e Torneios
+# 👾 Pixel Hub — Sistema de Gerenciamento de Jogadores e Torneios
 
 **📅 Data de produção:** Setembro de 2026
 
